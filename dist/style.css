@@ -743,3 +743,9 @@ html:not([data-theme=light]) header nav a:is(:hover,:focus-visible,[aria-current
 html:not([data-theme=light]) header .nav-contact{background:color-mix(in srgb,var(--accent) 9%,transparent);border-color:var(--line)}
 @media(prefers-reduced-motion:reduce){html:not([data-theme=light]) :is(header,.side-rail){transition:none}}
 html:not([data-theme=light]) .progress{background:var(--chrome-accent,var(--accent));transition:background-color .6s ease}
+/* Churn case study: live app */
+.case-live{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:12px 20px;border-radius:4px;background:#624096;color:#fff;font-size:14px}
+.case-live:hover{background:#4f3180}
+.case-live:focus-visible,.case-shot:focus-visible{outline:3px solid #9075b2;outline-offset:3px}
+.case-shot{display:block;margin-top:18px;border:1px solid #cec2dc;border-radius:6px;overflow:hidden}
+.case-shot img{display:block;width:100%;height:auto}
